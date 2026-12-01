@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idleon Stamps &amp; Alchemy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="pages" aria-label="Pages">
+      <a href="index.html" aria-current="page">Stamps &amp; Alchemy</a>
+      <a href="cards.html">Cards</a>
+      <a href="bonuses.html">Bonus finder</a>
+    </nav>
+    <div>
+      <div class="eyebrow" id="exported"></div>
+      <h1>Stamps &amp; Alchemy</h1>
+    </div>
+    <div class="summary" id="summary"></div>
+  </header>
+
+  <div class="bar">
+    <nav aria-label="Sections">
+      <a href="#characters">Characters</a><a href="#stamps">Stamps</a><a href="#alchemy">Bubbles</a><a href="#vials">Vials</a>
+    </nav>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Filter: drop rate, choppin, STR…" aria-label="Filter stamps, bubbles and vials">
+      <label class="check"><input type="checkbox" id="hideLocked"> Hide locked</label>
+      <label class="check">Sort
+        <select id="sort" aria-label="Sort order">
+          <option value="game">Game order</option>
+          <option value="low">Lowest level first</option>
+          <option value="high">Highest level first</option>
+          <option value="ready">Ready to level up first</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <section id="characters">
+    <div class="sec-head"><h2>Characters</h2><p>Class, level and the active bubbles each one has equipped.</p></div>
+    <div class="chars" id="chars"></div>
+  </section>
+
+  <section id="stamps">
+    <div class="sec-head"><h2>Stamps</h2><p>Account-wide. The bar compares each stamp with your highest stamp in that group, so short bars are the cheap catch-up upgrades.</p></div>
+    <div class="stamp-groups" id="stampGroups"></div>
+  </section>
+
+  <section id="alchemy">
+    <div class="sec-head"><h2>Bubbles</h2><p>Bonus values are the bubble's own base value at its level, before vials, other multipliers or the class-family boost. Costs are for the next level, with each cauldron's Cost upgrade applied but not other discounts (vials, Bargain Tag…), so the game may ask a little less.</p></div>
+    <div class="liquids" id="liquids" aria-label="Liquids"></div>
+    <div class="cauldrons" id="cauldrons"></div>
+  </section>
+
+  <section id="vials">
+    <div class="sec-head"><h2>Vials</h2><p id="vialNote"></p></div>
+    <div class="vials" id="vialGrid"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+{
+  "measured": "2026-11-22 19:06",
+  "throws_used": 3,
+  "ui": {
+    "lane": {
+      "left": 827,
+      "right": 1377,
+      "top": 512,
+      "bottom": 524
+    },
+    "bar": {
+      "left": 762,
+      "right": 779,
+      "top": 414,
+      "bottom": 526
+    },
+    "throw": [
+      803,
+      518
+    ]
+  },
+  "lane_px": [
+    827,
+    1377
+  ],
+  "log": "C:\\Portfolio\\Games\\IdleonChopBot\\logs\\fish_20261122_190636",
+  "dropped_as_outliers": [],
+  "power_range_measured": [
+    0.0,
+    0.973
+  ],
+  "landing_from_power": {
+    "formula": "landing = slope * power + offset  (power 0..1 of the bar, landing 0..1 of the lane)",
+    "slope": 0.8126,
+    "offset": 0.0645,
+    "typical_error": 0.0175,
+    "max_error": 0.0206,
+    "quadratic": {
+      "a": 0.2996,
+      "b": 0.5062,
+      "c": 0.082,
+      "typical_error": 0.0,
+      "max_error": 0.0
+    }
+  },
+  "flight_time": {
+    "formula": "seconds from release to landing = slope * landing + offset",
+    "slope": 0.6471,
+    "offset": 0.6163,
+    "max_error_s": 0.016
+  },
+  "bar_timing": {
+    "full_after_s": [
+      0.931
+    ],
+    "fill_starts_after_s": 0.19,
+    "previous_estimate_s": 0.969
+  },
+  "min_force": [
+    {
+      "hold_s": 0.032,
+      "power": 0.0,
+      "landed": true,
+      "land_frac": 0.082,
+      "flight_s": 0.655
+    }
+  ],
+  "release_lag_s": 0.0254,
+  "fill_max": 0.955,
+  "throws": [
+    {
+      "target": "full",
+      "hold_s": 0.965,
+      "fill_at_release": 1.0,
+      "release_lag_s": null,
+      "raw_fill": 0.955,
+      "peak_fill": 1.0,
+      "power": 0.973,
+      "first_fill_s": 0.199,
+      "full_s": 0.931,
+      "launched": true,
+      "landed": true,
+      "land_x": 1299.0,
+      "land_y": 497.3,
+      "land_frac": 0.8582,
+      "flight_s": 1.17,
+      "launch_s": 0.054,
+      "bombs": "",
+      "skipped_before": 0
+    },
+    {
+      "target": "tap",
+      "hold_s": 0.032,
+      "fill_at_release": 0.0,
+      "release_lag_s": null,
+      "raw_fill": 0.0,
+      "peak_fill": 0.0,
+      "power": 0.0,
+      "first_fill_s": null,
+      "full_s": null,
+      "launched": true,
+      "landed": true,
+      "land_x": 872.1,
+      "land_y": 499.1,
+      "land_frac": 0.082,
+      "flight_s": 0.655,
+      "launch_s": 0.057,
+      "bombs": "",
+      "skipped_before": 0
+    },
+    {
+      "target": 0.1,
+      "hold_s": 0.331,
+      "fill_at_release": 0.098,
+      "release_lag_s": 0.0254,
+      "raw_fill": 0.143,
+      "peak_fill": 0.143,
+      "power": 0.145,
+      "first_fill_s": 0.18,
+      "full_s": null,
+      "launched": true,
+      "landed": true,
+      "land_x": 915.9,
+      "land_y": 499.1,
+      "land_frac": 0.1617,
+      "flight_s": 0.737,
+      "launch_s": 0.053,
+      "bombs": "1138-1182",
+      "skipped_before": 0
+    }
+  ]
+}

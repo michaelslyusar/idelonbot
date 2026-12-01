@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idleon Bonus Finder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="pages" aria-label="Pages">
+      <a href="index.html">Stamps &amp; Alchemy</a>
+      <a href="cards.html">Cards</a>
+      <a href="bonuses.html" aria-current="page">Bonus finder</a>
+    </nav>
+    <div>
+      <div class="eyebrow" id="sourceNote"></div>
+      <h1>Bonus finder</h1>
+    </div>
+    <p class="lede">Pick a benefit to see every source of it in the game, with where you stand on each one.
+      Your status comes from your save; sources it can't read show as “not tracked”.</p>
+  </header>
+
+  <div class="bar">
+    <div class="finder">
+      <label class="field" for="benefit"><span class="eyebrow">Benefit</span>
+        <select id="benefit"></select>
+      </label>
+      <label class="field grow" for="custom"><span class="eyebrow">Search bonus text</span>
+        <input type="search" id="custom" placeholder="e.g. multi-log, golden food, gem">
+      </label>
+      <label class="field" for="show"><span class="eyebrow">Show</span>
+        <select id="show">
+          <option value="all">All sources</option>
+          <option value="todo">Missing or partial</option>
+          <option value="have">Ones I have</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <section aria-live="polite">
+    <div class="summary" id="counts"></div>
+    <div id="results" class="groups"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</div>
+<script src="bonuses.js"></script>
+<script src="bonuses-app.js"></script>
+</body>
+</html>

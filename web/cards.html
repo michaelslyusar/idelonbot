@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idleon Cards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <nav class="pages" aria-label="Pages">
+      <a href="index.html">Stamps &amp; Alchemy</a>
+      <a href="cards.html" aria-current="page">Cards</a>
+      <a href="bonuses.html">Bonus finder</a>
+    </nav>
+    <div>
+      <div class="eyebrow" id="exported"></div>
+      <h1>Cards</h1>
+    </div>
+    <div class="summary" id="summary"></div>
+  </header>
+
+  <div class="bar">
+    <nav aria-label="Sections">
+      <a href="#loadouts">Loadouts</a><a href="#closest">Closest to a star</a><a href="#collection">Collection</a>
+    </nav>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Filter: choppin, drop rate, boss…" aria-label="Filter cards">
+      <label class="check"><input type="checkbox" id="hideMissing"> Hide not found</label>
+      <label class="check">Sort
+        <select id="sort" aria-label="Sort order">
+          <option value="game">Game order</option>
+          <option value="closest">Closest to next star</option>
+          <option value="most">Most stars first</option>
+          <option value="fewest">Fewest stars first</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <section id="loadouts">
+    <div class="sec-head"><h2>Loadouts</h2><p>Cards each character has equipped, and their card set bonus.</p></div>
+    <div class="chars" id="loadoutGrid"></div>
+  </section>
+
+  <section id="closest">
+    <div class="sec-head"><h2>Closest to a star</h2><p>Unmaxed cards you own, ranked by how far along they are toward their next star.</p></div>
+    <div class="closest" id="closestGrid"></div>
+  </section>
+
+  <section id="collection">
+    <div class="sec-head"><h2>Collection</h2><p id="collectionNote"></p></div>
+    <div class="card-groups" id="groups"></div>
+  </section>
+
+  <footer>Card data and star thresholds follow Idleon Toolbox (download_toolbox.py). Counts come from your save (build_progress_page.py).</footer>
+</div>
+<script src="cards.js"></script>
+<script src="cards-app.js"></script>
+</body>
+</html>
